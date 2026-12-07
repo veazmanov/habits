@@ -38,7 +38,7 @@ Run the tests with `php artisan test`.
 
 Same as the other Laravel apps, with its own SQLite database:
 
-1. Clone into e.g. `/var/www/habits`, then `composer install --no-dev --optimize-autoloader` and `npm ci && npm run build`.
+1. Clone into e.g. `/var/www/habits.vjbe.net`, then `composer install --no-dev --optimize-autoloader` and `npm ci && npm run build`.
 2. `.env`: set `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL=https://habits.vjbe.net`, `APP_TIMEZONE=Europe/Amsterdam`, and the Fastmail SMTP settings.
 3. `touch database/database.sqlite && php artisan migrate --force`.
 4. Make `storage/`, `bootstrap/cache/` and `database/` writable by the web server user.
